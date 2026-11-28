@@ -4,8 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://thewordandnote.com/">
-<title>Content Writing Services & SEO Copywriting Agency | The Word & Note</title>
-<meta name="description" content="Get 100% original human-written content, SEO blogs, website copy and social media content that builds trust and drives business growth.">
+<title>Content Writing & SEO Copywriting Agency | The Word & Note</title>
+<meta name="description" content="Human-written SEO content, website copy, blogs, and social media writing for growing brands. Get clear strategy, original drafts, and measurable growth.">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thewordandnote.com/">
+<meta property="og:title" content="Content Writing & SEO Copywriting Agency | The Word & Note">
+<meta property="og:description" content="Human-written SEO content, website copy, blogs, and social media writing for growing brands. Get clear strategy, original drafts, and measurable growth.">
+<meta property="og:image" content="https://thewordandnote.com/assets/images/branding/logo.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Word & Note",
+  "url": "https://thewordandnote.com/",
+  "logo": "https://thewordandnote.com/assets/images/branding/logo.png",
+  "email": "contact@thewordandnote.com",
+  "telephone": "+919205877587",
+  "sameAs": [
+    "https://www.instagram.com/thewordandnote?bqrl=a24ya3duNzV1NzB1",
+    "https://www.facebook.com/share/1KbCbjZvsy/",
+    "https://www.linkedin.com/in/thewordandnote"
+  ]
+}
+</script>
 
 <meta name="theme-color" content="#0B0F19">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,11 +186,42 @@ $('#yr').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');const b=e.target.querySelector('[data-c]');if(b&&!b.d){b.d=1;let t=+b.dataset.c,n=0;const k=setInterval(()=>{n+=Math.ceil(t/40);if(n>=t){n=t;clearInterval(k)}b.textContent=n},35)}io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.12+'s';io.observe(el)});
 $('#burger').onclick=()=>$('#nav').classList.toggle('open');
-// chatbot
-const ms=$('#ms');function add(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;ms.append(d);ms.scrollTop=1e5}
-function ask(q){add(q,'u');setTimeout(()=>add("Great question! Please email contact@thewordandnote.com and our team will help you personally.",'b'),500)}
-$('#qk').innerHTML=['Services','Pricing','Get started'].map(q=>`<button>${q}</button>`).join('');$('#qk').onclick=e=>e.target.tagName=='BUTTON'&&ask(e.target.textContent);
-add("Hi! I'm the Word & Note assistant. Ask me about services, pricing or getting started.",'b');
+
+// Smart static chatbot
+const ms=$('#ms');
+function add(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;ms.append(d);ms.scrollTop=1e5}
+
+function getBotReply(raw){
+  const q=raw.toLowerCase();
+  if(/pric|cost|rate|fee|budget|how much|charge/.test(q)){
+    return "Pricing depends on word count, research depth, and deliverables. Check our /pricing/ page or share your scope on /contact/ for a tailored quote.";
+  }
+  if(/service|offer|write|writing|seo|blog|copy|social|content/.test(q)){
+    return "We offer 100% human-written SEO content, website copywriting, blog writing, social media content, and ad/marketing copy. Visit /services/ to see everything.";
+  }
+  if(/industr|sector|niche|work|portfolio|sample|case|client|fintech|health|account/.test(q)){
+    return "We write across industries including startups, SaaS, accounting/finance, healthcare, civil/real estate, e-commerce, and more. Explore /industries/ and /work/.";
+  }
+  if(/time|turnaround|fast|deliver|how long|revis|process|start|get started/.test(q)){
+    return "Once you share your brief, we research, draft from scratch, and include revisions so you get ready-to-publish copy. Head to /contact/ to kick things off!";
+  }
+  if(/contact|email|mail|call|phone|whatsapp|reach|support|human/.test(q)){
+    return "You can reach us at contact@thewordandnote.com, call or WhatsApp +91 92058 77587, or fill out the form on /contact/.";
+  }
+  if(/hi|hello|hey|namaste|good morning|good evening/.test(q)){
+    return "Hello! Ask me about our content & SEO services, industries we cover, pricing, or how to get started.";
+  }
+  return "For specific project questions, check /faqs/ or message us at contact@thewordandnote.com / +91 92058 77587 and our team will reply directly.";
+}
+
+function ask(q){
+  add(q,'u');
+  setTimeout(()=>add(getBotReply(q),'b'),400);
+}
+
+$('#qk').innerHTML=['Services','Pricing','Get started'].map(q=>`<button>${q}</button>`).join('');
+$('#qk').onclick=e=>e.target.tagName=='BUTTON'&&ask(e.target.textContent);
+add("Hi! I'm the Word & Note assistant. Ask me about services, pricing, industries, or getting started.",'b');
 $('#cbt').onclick=()=>$('#cw').classList.toggle('on');
 $('#cf').onsubmit=e=>{e.preventDefault();const v=$('#ci').value.trim();if(v){ask(v);$('#ci').value=''}};
 </script>
