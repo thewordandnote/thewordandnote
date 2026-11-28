@@ -3,22 +3,42 @@
 
   <url>
     <loc>https://thewordandnote.com/</loc>
-    <priority>1.0</priority>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
     <loc>https://thewordandnote.com/services/</loc>
-    <priority>0.9</priority>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://thewordandnote.com/industries/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://thewordandnote.com/work/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://thewordandnote.com/pricing/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://thewordandnote.com/faqs/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
     <loc>https://thewordandnote.com/about/</loc>
-    <priority>0.8</priority>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
     <loc>https://thewordandnote.com/contact/</loc>
-    <priority>0.8</priority>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
 </urlset>
