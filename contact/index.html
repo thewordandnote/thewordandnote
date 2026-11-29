@@ -69,8 +69,11 @@ h2{font-size:clamp(28px,4vw,44px);line-height:1.2;margin-bottom:16px;font-weight
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin-bottom:12px;cursor:pointer}
 .faq summary{font:600 16px Poppins;list-style:none}.faq summary:after{content:"+";float:right;color:var(--b);font-size:22px;line-height:1}.faq details[open] summary:after{content:"–"}.faq p{color:var(--mut);margin-top:12px}
 .cta{background:var(--g);border-radius:28px;padding:60px 30px;text-align:center}.cta .btn{background:#0B0F19;box-shadow:none}
-form{display:grid;gap:14px}input,textarea,select{width:100%;background:#0f1424;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:#fff;font:inherit;outline:0;transition:.2s}
-input:focus,textarea:focus,select:focus{border-color:var(--b)}textarea{min-height:130px;resize:vertical}
+form{display:grid;gap:14px}
+input,textarea,select{width:100%;background:#0f1424;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:#fff;font:inherit;outline:0;transition:.2s}
+input:focus,textarea:focus,select:focus{border-color:var(--b)}
+textarea{min-height:130px;resize:vertical}
+.phone-row{display:grid;grid-template-columns:145px 1fr;gap:10px}
 #fm{font-size:14px;color:var(--b)}
 footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:40px}.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
 footer p,footer a{color:var(--mut);font-size:14px;display:block;margin:6px 0}footer a:hover{color:#fff}
@@ -79,6 +82,7 @@ footer p,footer a{color:var(--mut);font-size:14px;display:block;margin:6px 0}foo
 .socials a:hover{border-color:var(--b);color:#fff;transform:translateY(-2px);background:rgba(124,92,255,.2)}
 .cp{text-align:center;margin-top:34px;color:var(--mut);font-size:13px}
 @media(max-width:900px){.split,.fg{grid-template-columns:1fr}.grid{grid-template-columns:1fr}#burger{display:block}nav{display:none;position:absolute;top:106px;left:0;right:0;background:#0B0F19;flex-direction:column;padding:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.top-bar .wrap{justify-content:center;font-size:12.5px}}
+@media(max-width:520px){.phone-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -104,10 +108,76 @@ footer p,footer a{color:var(--mut);font-size:14px;display:block;margin:6px 0}foo
 <main>
 <section><div class="wrap split"><div><span class="tag">Contact Us</span><h2>Let's turn your ideas into content <span class="grad">your audience remembers.</span></h2><p class="sub">Request a quote or book a free strategy session. We reply within one business day.</p>
 <ul class="ck"><li>Email: <a href="mailto:contact@thewordandnote.com">contact@thewordandnote.com</a></li><li>Free strategy session</li><li>Proposal before any work begins</li></ul></div>
-<div class="card"><form id="cfm"><input name="name" placeholder="Full Name" required><input name="company" placeholder="Company Name"><input type="email" name="email" placeholder="Email Address" required><input name="country" placeholder="Country"><select name="service"><option>SEO Content Writing</option><option>Website Copywriting</option><option>Blog Writing</option><option>Social Media Management</option><option>Email Copywriting</option><option>Product Descriptions</option></select><textarea name="message" placeholder="Project details / message" required></textarea><button class="btn" id="sb">Let's Talk</button><p id="fm"></p></form></div></div></section>
+<div class="card"><form id="cfm">
+<input name="name" placeholder="Full Name" required>
+<input name="company" placeholder="Company Name">
+<input type="email" name="email" placeholder="Email Address" required>
+<div class="phone-row">
+<select name="country_code" aria-label="Country Code">
+<option value="+91" selected>+91 (IN)</option>
+<option value="+1">+1 (US/CA)</option>
+<option value="+44">+44 (UK)</option>
+<option value="+61">+61 (AU)</option>
+<option value="+971">+971 (AE)</option>
+<option value="+65">+65 (SG)</option>
+<option value="+49">+49 (DE)</option>
+<option value="+33">+33 (FR)</option>
+<option value="+39">+39 (IT)</option>
+<option value="+34">+34 (ES)</option>
+<option value="+31">+31 (NL)</option>
+<option value="+41">+41 (CH)</option>
+<option value="+46">+46 (SE)</option>
+<option value="+47">+47 (NO)</option>
+<option value="+45">+45 (DK)</option>
+<option value="+358">+358 (FI)</option>
+<option value="+353">+353 (IE)</option>
+<option value="+48">+48 (PL)</option>
+<option value="+351">+351 (PT)</option>
+<option value="+43">+43 (AT)</option>
+<option value="+32">+32 (BE)</option>
+<option value="+64">+64 (NZ)</option>
+<option value="+81">+81 (JP)</option>
+<option value="+82">+82 (KR)</option>
+<option value="+86">+86 (CN)</option>
+<option value="+852">+852 (HK)</option>
+<option value="+60">+60 (MY)</option>
+<option value="+62">+62 (ID)</option>
+<option value="+66">+66 (TH)</option>
+<option value="+63">+63 (PH)</option>
+<option value="+84">+84 (VN)</option>
+<option value="+966">+966 (SA)</option>
+<option value="+974">+974 (QA)</option>
+<option value="+965">+965 (KW)</option>
+<option value="+968">+968 (OM)</option>
+<option value="+973">+973 (BH)</option>
+<option value="+94">+94 (LK)</option>
+<option value="+977">+977 (NP)</option>
+<option value="+880">+880 (BD)</option>
+<option value="+92">+92 (PK)</option>
+<option value="+27">+27 (ZA)</option>
+<option value="+234">+234 (NG)</option>
+<option value="+254">+254 (KE)</option>
+<option value="+20">+20 (EG)</option>
+<option value="+55">+55 (BR)</option>
+<option value="+52">+52 (MX)</option>
+<option value="+54">+54 (AR)</option>
+<option value="+56">+56 (CL)</option>
+<option value="+57">+57 (CO)</option>
+<option value="+90">+90 (TR)</option>
+<option value="+7">+7 (RU/KZ)</option>
+</select>
+<input type="tel" name="mobile" placeholder="Mobile Number" pattern="[0-9\s\-]{6,15}" title="Enter a valid mobile number" required>
+</div>
+<input name="country" placeholder="Country">
+<select name="service"><option>SEO Content Writing</option><option>Website Copywriting</option><option>Blog Writing</option><option>Social Media Management</option><option>Email Copywriting</option><option>Product Descriptions</option></select>
+<textarea name="message" placeholder="Project details / message" required></textarea>
+<button class="btn" id="sb">Let's Talk</button><p id="fm"></p>
+</form></div></div></section>
 <script>
 const KEY='YOUR_WEB3FORMS_ACCESS_KEY';
 document.querySelector('#cfm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),m=document.querySelector('#fm');
+const fullPhone=(f.get('country_code')+' '+f.get('mobile').trim()).trim();
+f.set('phone',fullPhone);
 if(KEY.startsWith('YOUR_')){const body=[...f.entries()].map(([k,v])=>k+': '+v).join('\n');const l=document.createElement('a');l.href='mailto:contact@thewordandnote.com?subject='+encodeURIComponent('New enquiry from '+f.get('name'))+'&body='+encodeURIComponent(body);l.target='_top';document.body.append(l);l.click();l.remove();m.textContent='Opening your email app… if nothing opens, email contact@thewordandnote.com directly.';return}
 f.append('access_key',KEY);f.append('subject','New enquiry from The Word & Note website');document.querySelector('#sb').textContent='Sending…';
 try{const r=await(await fetch('https://api.web3forms.com/submit',{method:'POST',body:f})).json();m.textContent=r.success?'✅ Thank you! We will reply within one business day.':'Something went wrong. Please email us directly.';if(r.success)e.target.reset()}catch(x){m.textContent='Network error. Please email contact@thewordandnote.com'}document.querySelector('#sb').textContent="Let's Talk"};
